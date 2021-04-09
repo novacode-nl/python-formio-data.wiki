@@ -1,4 +1,4 @@
-Welcome to the python-formio-data wiki!
+
 
 # Nested Components
 
