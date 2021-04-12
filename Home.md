@@ -1,5 +1,3 @@
-# Python formiodata
-
 ## Nested Components
 
 ### Unit Tests - Form Builder
