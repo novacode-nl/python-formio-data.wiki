@@ -2,9 +2,20 @@
 
 ### Unit Tests - Form Builder
 
-**Schema JSON**
+**Unittest**
 
-File: `tests/data/test_nesting_datagrid_builder.json`
+File: `tests/test_nested_components.py`\
+[test_nested_components.py](https://github.com/novacode-nl/python-formio-data/blob/fix-nested-components/tests/test_nested_components.py)
+
+**Builder data (Schema JSON)**
+
+File: `tests/data/test_nested_components_builder.json`\
+[test_nested_components_builder.json](https://github.com/novacode-nl/python-formio-data/blob/fix-nested-components/tests/data/test_nested_components_builder.json)
+
+**Form data (JSON)**
+
+File: `tests/data/test_nested_components_form.json`\
+[test_nested_components_form.json](https://github.com/novacode-nl/python-formio-data/blob/fix-nested-components/tests/data/test_nested_components_form.json)
 
 **Screenshot**
 
